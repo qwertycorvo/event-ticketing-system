@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EventHub - Premium Event Ticketing System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">
+                <span class="logo-icon">🎫</span>
+                <span class="logo-text">EventHub</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#bookings" class="nav-link">My Bookings</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <button class="cart-btn" id="cartBtn">
+                🛒 <span class="cart-count">0</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Discover Your Next Experience</h1>
+            <p class="hero-subtitle">Book tickets to concerts, conferences, sports, and more</p>
+            <input type="text" class="search-bar" id="searchInput" placeholder="Search events by name, location, or category...">
+        </div>
+    </section>
+
+    <!-- Filter Section -->
+    <section class="filters-section">
+        <div class="container">
+            <div class="filters">
+                <select id="categoryFilter" class="filter-select">
+                    <option value="">All Categories</option>
+                    <option value="Music">🎵 Music</option>
+                    <option value="Sports">⚽ Sports</option>
+                    <option value="Conference">💼 Conference</option>
+                    <option value="Theater">🎭 Theater</option>
+                    <option value="Workshop">🎓 Workshop</option>
+                </select>
+                <select id="priceFilter" class="filter-select">
+                    <option value="">All Prices</option>
+                    <option value="budget">Under $50</option>
+                    <option value="mid">$50 - $150</option>
+                    <option value="premium">$150+</option>
+                </select>
+                <button id="resetFiltersBtn" class="btn-secondary">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section class="events-section" id="events">
+        <div class="container">
+            <h2 class="section-title">Featured Events</h2>
+            <div class="events-grid" id="eventsGrid">
+                <!-- Events will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- My Bookings Section -->
+    <section class="bookings-section" id="bookings">
+        <div class="container">
+            <h2 class="section-title">My Bookings</h2>
+            <div class="bookings-container">
+                <div id="bookingsList" class="bookings-list">
+                    <p class="empty-message">No bookings yet. Start booking events!</p>
+                </div>
+                <div class="booking-summary">
+                    <h3>Cart Summary</h3>
+                    <div class="summary-item">
+                        <span>Total Items:</span>
+                        <span id="totalItems">0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Total Price:</span>
+                        <span id="totalPrice">$0.00</span>
+                    </div>
+                    <button id="checkoutBtn" class="btn-primary" style="width: 100%; margin-top: 20px;">Proceed to Checkout</button>
+                    <button id="clearCartBtn" class="btn-secondary" style="width: 100%; margin-top: 10px;">Clear Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Get in Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="info-card">
+                        <span class="info-icon">📧</span>
+                        <h3>Email</h3>
+                        <p>support@eventhub.com</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">📞</span>
+                        <h3>Phone</h3>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                    <div class="info-card">
+                        <span class="info-icon">📍</span>
+                        <h3>Location</h3>
+                        <p>123 Event Street, NY 10001</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea placeholder="Your Message" rows="5" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal for Event Details -->
+    <div id="eventModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="modalBody"></div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 EventHub. All rights reserved. | Powered by Premium Ticketing System</p>
+            <div class="footer-links">
+                <a href="#">Privacy Policy</a> | 
+                <a href="#">Terms of Service</a> | 
+                <a href="#">FAQ</a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="javascript"></script>
+</body>
+</html>
